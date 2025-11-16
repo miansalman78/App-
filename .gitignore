@@ -34,10 +34,13 @@ yarn-error.*
 
 # local env files
 .env*.local
-.env
 backend/.env
 
 # typescript
 *.tsbuildinfo
 
 app-example
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
